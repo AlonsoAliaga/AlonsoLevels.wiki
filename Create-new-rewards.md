@@ -8,7 +8,7 @@ Normal: //This is the main section
     #This allows you to restrict this reward to be claimed ONLY in certain servers
     #Use [] if it can be claimable in all servers
     Servers: [] //Add servers if you want this claim only be available in that server(s)
-    Lore: //Custom lore
+    Lore: //Custom lore. Up to you what to give, recommended to follow the format.
     - ""
     - "&8+&b100 &7Network Experience"
     - ""
