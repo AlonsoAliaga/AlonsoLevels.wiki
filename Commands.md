@@ -16,7 +16,7 @@ There is only one command: **/alonsolevels**\
 **Description:** Open rewards gui\
 **Permission:** No permission.
 
-### /alonsolevels stats <player>
+### /alonsolevels stats \<player>
 **Description:** Check others statistics\
 **Permission:** alonsolevels.stats.others
 
@@ -28,31 +28,31 @@ There is only one command: **/alonsolevels**\
 **Description:** Reset player data **(Console only)**\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addexp <player> <amount>
+### /alonsolevels addexp \<player> <amount>
 **Description:** Add experience to player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addrandomexp <player> <min> <max>
+### /alonsolevels addrandomexp \<player> \<min> \<max>
 **Description:** Add random experience to player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels removeexp <player> <amount>
+### /alonsolevels removeexp \<player> \<amount>
 **Description:** Remove experience from player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels setexp <player> <experience>
+### /alonsolevels setexp \<player> \<experience>
 **Description:** Set player's experience\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addlevel <player> <amount>
+### /alonsolevels addlevel \<player> \<amount>
 **Description:** Add levels to player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels removelevel <player> <amount>
+### /alonsolevels removelevel \<player> \<amount>
 **Description:** Remove levels from player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels setlevel <player> <level>
+### /alonsolevels setlevel \<player> \<level>
 **Description:** Set player's level\
 **Permission:** alonsolevels.admin
 
