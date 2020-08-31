@@ -7,7 +7,7 @@ There is only one command: **/alonsolevels**\
 /alvl\
 /alvls
 
-Some commands supports <no-output> argument to mute output when using a command correctly.\
+Some commands supports \<no-output> argument to mute output when using a command correctly.\
 This is useful if you want to add the command as a reward command for a minigame, this will prevent\
 your console being spammed by messages like: "**You added 1000 experience points to AlonsoAliaga.**"\
 \
