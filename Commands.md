@@ -1,7 +1,7 @@
 ## Commands
 There is only one command: **/alonsolevels**\
 \
-**Aliases are:**\
+**Aliases available are:**\
 /alevels\
 /alevel\
 /alvl\
