@@ -1,6 +1,10 @@
 ## Commands
 There is only one command: **/alonsolevels**\
-**Aliases are:** /alevels /alevel /alvl /alvls
+**Aliases are:**\
+/alevels\
+/alevel\
+/alvl\
+/alvls
 
 ## Sub commands
 ### /alonsolevels rewards <player>
