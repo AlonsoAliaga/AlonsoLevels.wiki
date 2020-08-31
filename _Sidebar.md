@@ -3,6 +3,7 @@
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Placeholders)
++ [Create rewards](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Placeholders)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/X/)
 ## Plugin stats
