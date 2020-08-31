@@ -8,7 +8,7 @@ There is only one command: **/alonsolevels**\
 /alvls
 
 ## Sub commands
-### /alonsolevels rewards <player>
+### /alonsolevels rewards \<player>
 **Description:** Open rewards gui for player\
 **Permission:** alonsolevels.admin
 
