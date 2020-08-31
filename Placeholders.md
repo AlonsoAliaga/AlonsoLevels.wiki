@@ -1,4 +1,56 @@
 ## Placeholders
 Available placeholders for PlaceholdersAPI.
-### %alonsolevels_%**sd**
-**Returns: %alonsolevels_%\
+### %alonsolevels_developer%
+Returns plugin developer.\
+**Example:** AlonsoAliaga
+### %alonsolevels_version%
+Returns plugin version.\
+**Example:** 0.1-BETA
+### %alonsolevels_level%
+Returns player's level.\
+**Example:** 200
+### %alonsolevels_level_formate%
+Returns player's level with star.\
+**Example:** 200✫
+### %alonsolevels_experience%
+Returns player's experience.\
+**Example:** 120000
+### %alonsolevels_experience_format%
+Returns player's experience with format.\
+**Example:** 120k
+### %alonsolevels_progress_bar%
+Returns current level progress bar.\
+**Example:** ◼️ ◼️ ◼️ ◼️ ◼️ ◼️ ◼️ ◼️ ▢ ▢ ▢ ▢
+### %alonsolevels_empty_progress_bar%
+Returns empty progress bar.\
+**Example:** ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢
+### %alonsolevels_progress%
+Returns current level progress with color.\
+**Example:** 12000/150000
+### %alonsolevels_progress_format%
+Returns current level progress with color and format.\
+**Example:** 12k/150k
+### %alonsolevels_progress_stripped%
+Returns current level progress without color.\
+**Example:** 12000/150000
+### %alonsolevels_progress_stripped_format%
+Returns current level progress without color but format.\
+**Example:** 12k/150k
+### %alonsolevels_progress_percent%
+Returns current level progress percent.\
+**Example:** 78
+### %alonsolevels_progress_percent_format%
+Returns current level progress percent with % symbol.\
+**Example:** 78%
+### %alonsolevels_experience_to_level_up%
+Returns experience left to level up.\
+**Example:** 60000
+### %alonsolevels_experience_to_level_up_format%
+Returns experience left to level up with format.\
+**Example:** 60k
+### %alonsolevels_experience_in_current_level%
+Returns experience in current level.\
+**Example:** 120000
+### %alonsolevels_required_experience_in_current_level%
+Returns experience in current level with format.\
+**Example:** 120k
