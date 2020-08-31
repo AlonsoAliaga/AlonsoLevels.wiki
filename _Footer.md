@@ -1,1 +1,1 @@
-AlonsoLevels - Developer by AlonsoAliaga
+AlonsoLevels - Developed by AlonsoAliaga
