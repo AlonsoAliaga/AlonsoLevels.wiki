@@ -4,7 +4,7 @@
 This plugin adds something that has always been desired by server owners.\
 This plugin adds a level system you can use across multiple servers with custom rewards for players.\
 \
-[B]This plugin does NOT include a quest system.[/B]
+**This plugin does NOT include a quest system.**
 
 ## Resources
 - [Spigot resource](https://www.spigotmc.org/resources/X/)
