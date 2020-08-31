@@ -21,6 +21,9 @@ Returns player's experience with format.\
 ### %alonsolevels_progress_bar%
 Returns current level progress bar.\
 **Example:** ◼️ ◼️ ◼️ ◼️ ◼️ ◼️ ◼️ ◼️ ▢ ▢ ▢ ▢
+### %alonsolevels_progress_bar_format%
+Returns current level progress bar, if player is in maximum level returns message from config.\
+**Example:** MAX LEVEL!
 ### %alonsolevels_empty_progress_bar%
 Returns empty progress bar.\
 **Example:** ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢ ▢
