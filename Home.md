@@ -2,7 +2,9 @@
 
 # AlonsoLevels
 This plugin adds something that has always been desired by server owners.\
-This plugin adds a level system you can use across multiple servers with custom rewards for players.
+This plugin adds a level system you can use across multiple servers with custom rewards for players.\
+\
+[B]This plugin does NOT include a quest system.[/B]
 
 ## Resources
 - [Spigot resource](https://www.spigotmc.org/resources/X/)
