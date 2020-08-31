@@ -1,5 +1,3 @@
-Welcome to the AlonsoLevels wiki!
-
 ![Logo](IMAGE)
 
 # AlonsoLevels
