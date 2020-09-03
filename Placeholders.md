@@ -9,7 +9,7 @@ Returns plugin version.\
 ### %alonsolevels_level%
 Returns player's level.\
 **Example:** 200
-### %alonsolevels_level_formate%
+### %alonsolevels_level_format%
 Returns player's level with star.\
 **Example:** 200✫
 ### %alonsolevels_experience%
