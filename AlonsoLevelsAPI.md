@@ -34,7 +34,7 @@ AlonsoLevelsAPI can be used to make some checks and modify player data easily.
 + Open normal gui for player. Returns whether success or not.
 ### `boolean openNormalGUI(Player player, int page)`
 + Open normal gui for player with page specified. Returns whether success or not.
-[New methods added in 1.1-BETA]
+## [New methods added in 1.1-BETA]
 ### `boolean isVeteranEnabled()`
 + Returns if veteran mode is enabled in config.yml
 ### `double getAdditionalCoinMultiplier(UUID uuid)`
