@@ -1,7 +1,7 @@
 # AlonsoLevelsAPI
 AlonsoLevelsAPI can be used to make some checks and modify player data easily.
 ## `com.alonsoaliaga.alonsolevels.api.AlonsoLevelsAPI`
-### Available methods
+## Available methods
 ### `boolean isLoaded(UUID uuid)`
 + Returns if player is loaded.
 ### `int getLevel(UUID uuid)`
@@ -27,17 +27,19 @@ AlonsoLevelsAPI can be used to make some checks and modify player data easily.
 ### `String getProgressBar(UUID uuid)`
 + Returns progress bar for player. Returns empty bar if player is not loaded.
 ### `double getCoinMultiplier(UUID uuid)`
-+ Returns multiplier amount. Returns 0.0 if player is not loaded.
++ Returns multiplier amount. Returns 0.0 if player is not loaded. If multiplier is 3.0x returns 3.0
 ### `boolean openVeteranGUI(Player player)`
 + Open veteran gui for player. Returns whether success or not.
 ### `boolean openNormalGUI(Player player)`
 + Open normal gui for player. Returns whether success or not.
 ### `boolean openNormalGUI(Player player, int page)`
 + Open normal gui for player with page specified. Returns whether success or not.
-### `boolean isVeteranEnabled()` > Added in 1.1-BETA
+[New methods added in 1.1-BETA]
+### `boolean isVeteranEnabled()`
 + Returns if veteran mode is enabled in config.yml
-
-### Available events
+### `double getAdditionalCoinMultiplier(UUID uuid)`
++ Returns the additional multiplier added. If multiplier is 3.0x it means player receives +2.0x so it returns 2.0
+## Available events
 ### `PlayerRegisterEvent`
 + When player data is registered in database.
 ### `ResetDataEvent`
