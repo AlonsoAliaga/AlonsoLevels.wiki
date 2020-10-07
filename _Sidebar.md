@@ -4,6 +4,7 @@
 + [Commands](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Placeholders)
 + [Create new rewards](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Create-new-rewards)
++ [Leaderboards](https://github.com/AlonsoAliaga/AlonsoLevels/wiki/Leaderboards)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/83380/)
 ## Plugin stats
