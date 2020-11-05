@@ -12,6 +12,12 @@ Returns player's level.\
 ### %alonsolevels_level_format%
 Returns player's level with star.\
 **Example:** 200✫
+### %alonsolevels_next_level% (🔰 Added in 1.5-BETA)
+Returns player's next level or returns "&c&lMAX" if already max level (Taken from config).\
+**Example:** 201
+### %alonsolevels_next_level_format% (🔰 Added in 1.5-BETA)
+Returns player's next level with star or returns "&c&lMAX" if already max level (Taken from config).\
+**Example:** 201✫
 ### %alonsolevels_experience%
 Returns player's experience.\
 **Example:** 120000
