@@ -62,6 +62,14 @@ your console being spammed by messages like: "**You added 1000 experience points
 **Description:** Set player's level\
 **Permission:** alonsolevels.admin
 
+### /alonsolevels addmoney \<player> \<money> \<no-output> \<hide-notification> (🔰 PREMIUM ONLY)
+**Description:** Adds money directly to player's balance according to multipliers for that player.\
+**Permission:** alonsolevels.admin
+
+### /alonsolevels addrandommoney \<player> \<min> \<max> \<no-output> \<hide-notification> (🔰 PREMIUM ONLY)
+**Description:** Adds random money directly to player's balance according to multipliers for that player.\
+**Permission:** alonsolevels.admin
+
 ### /alonsolevels reload
 **Description:** Reload messages and some checks. **(Restart recommended)**\
 **Permission:** alonsolevels.admin
