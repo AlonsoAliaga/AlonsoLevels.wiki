@@ -6,7 +6,7 @@ AlonsoLevelsAPI can be used to make some checks and modify player data easily.
 + Returns if player is loaded.
 ### `int getLevel(UUID uuid)`
 + Returns player's level. Returns -1 if player is not loaded.
-### `String getColoredLevel(UUID uuid)`
+### `String getColoredLevel(UUID uuid)` (🔰 PREMIUM ONLY)
 + Returns player's level with color code.
 ### `int getExperience(UUID uuid)`
 + Returns player's experience. Returns -1 if player is not loaded.
