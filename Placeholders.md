@@ -75,3 +75,15 @@ Returns experience in current level.\
 ### %alonsolevels_required_experience_in_current_level%
 Returns experience in current level with format.\
 **Example:** 120k
+### %alonsolevels_coin_multiplier%
+Returns total coin multiplier for player or 1.0 if player is not loaded.\
+**Example:** 2.5 or 1.0
+### %alonsolevels_coin_multiplier_format%
+Returns total coin multiplier for player or 1.0 if player is not loaded, all in format from config.yml file.\
+**Example:** §62.5 or §71.0
+### %alonsolevels_additional_coin_multiplier%
+Returns total ADDITIONAL coin multiplier for player or 0.0 if player is not loaded.\
+**Example:** 1.5 or 0.0
+### %alonsolevels_additional_coin_multiplier_format%
+Returns total ADDITIONAL coin multiplier for player or 0.0 if player is not loaded, all in format from config.yml file.\
+**Example:** §6+1.5 or §7+0.0
