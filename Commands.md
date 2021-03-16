@@ -10,8 +10,11 @@ There is only one command: **/alonsolevels**\
 Some commands supports \<no-output> argument to mute output when using a command correctly.\
 This is useful if you want to add the command as a reward command for a minigame, this will prevent\
 your console being spammed by messages like: "**You added 1000 experience points to AlonsoAliaga.**"\
+Some commands supports \<hide-notification> argument to mute notification sent to target.\
+This is useful if you want to add the command as a reward command for a minigame and you don't\
+want to notify the player he's receiving experience like: "**+1000 Network Experience**"\
 \
-**Example:** /alonsolevels addexp AlonsoAliaga 1000 true
+**Example:** /alonsolevels addexp AlonsoAliaga 1000 true true
 
 ## Sub commands
 ### /alonsolevels rewards \<player>
@@ -34,31 +37,31 @@ your console being spammed by messages like: "**You added 1000 experience points
 **Description:** Reset player data **(Console only)**\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addexp \<player> <amount> \<no-output>
+### /alonsolevels addexp \<player> <amount> \<no-output> \<hide-notification>
 **Description:** Add experience to player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addrandomexp \<player> \<min> \<max> \<no-output>
+### /alonsolevels addrandomexp \<player> \<min> \<max> \<no-output> \<hide-notification>
 **Description:** Add random experience to player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels removeexp \<player> \<amount> \<no-output>
+### /alonsolevels removeexp \<player> \<amount> \<no-output> \<hide-notification>
 **Description:** Remove experience from player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels setexp \<player> \<experience> \<no-output>
+### /alonsolevels setexp \<player> \<experience> \<no-output> \<hide-notification>
 **Description:** Set player's experience\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addlevel \<player> \<amount> \<no-output>
+### /alonsolevels addlevel \<player> \<amount> \<no-output> \<hide-notification>
 **Description:** Add levels to player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels removelevel \<player> \<amount> \<no-output>
+### /alonsolevels removelevel \<player> \<amount> \<no-output> \<hide-notification>
 **Description:** Remove levels from player\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels setlevel \<player> \<level> \<no-output>
+### /alonsolevels setlevel \<player> \<level> \<no-output> \<hide-notification>
 **Description:** Set player's level\
 **Permission:** alonsolevels.admin
 
