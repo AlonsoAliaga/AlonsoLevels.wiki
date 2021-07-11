@@ -9,6 +9,9 @@ Returns plugin version.\
 ### %alonsolevels_level%
 Returns player's level.\
 **Example:** 200
+### %alonsolevels_color% (🔰 PREMIUM ONLY)
+Returns player's color based on his level. Requires colors.yml file configured.\
+**Example:** §a
 ### %alonsolevels_colored_level% (🔰 PREMIUM ONLY)
 Returns player's level with color defined in colors.yml file.\
 **Example:** 200
@@ -21,6 +24,9 @@ Returns player's level with star and with color defined in colors.yml file.\
 ### %alonsolevels_next_level% (🔰 Added in 1.5-BETA)
 Returns player's next level or returns "&c&lMAX" if already max level (Taken from config).\
 **Example:** 201
+### %alonsolevels_next_level_color% (🔰 PREMIUM ONLY)
+Returns player's next color level based on his level. Requires colors.yml file configured.\
+**Example:** §c
 ### %alonsolevels_colored_next_level% (🔰 PREMIUM ONLY)
 Returns player's next level with color defined or returns "&c&lMAX" if already max level (Taken from config).\
 **Example:** 201
