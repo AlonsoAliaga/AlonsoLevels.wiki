@@ -93,3 +93,15 @@ Returns total ADDITIONAL coin multiplier for player or 0.0 if player is not load
 ### %alonsolevels_additional_coin_multiplier_format%
 Returns total ADDITIONAL coin multiplier for player or 0.0 if player is not loaded, all in format from config.yml file.\
 **Example:** §6+1.5 or §7+0.0
+### %alonsolevels_available_normal_rewards% (🔰 PREMIUM ONLY)
+Returns amount of available normal rewards for the player to claim. This IGNORES server restrictions.\
+### %alonsolevels_available_veteran_rewards% (🔰 PREMIUM ONLY)
+Returns amount of available veteran rewards for the player to claim. This IGNORES server restrictions.\
+### %alonsolevels_available_all_rewards% (🔰 PREMIUM ONLY)
+Returns amount of available rewards for the player to claim. This IGNORES server restrictions.\
+### %alonsolevels_available_normal_rewards_format% (🔰 PREMIUM ONLY)
+Returns the string defined in config file when player has available normal rewards to claim. This IGNORES server restrictions.\
+### %alonsolevels_available_veteran_rewards_format% (🔰 PREMIUM ONLY)
+Returns the string defined in config file when player has available veteran rewards to claim. This IGNORES server restrictions.\
+### %alonsolevels_available_all_rewards_format% (🔰 PREMIUM ONLY)
+Returns the string defined in config file when player has available rewards to claim. This IGNORES server restrictions.\
