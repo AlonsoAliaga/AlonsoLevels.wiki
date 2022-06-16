@@ -68,13 +68,13 @@ want to notify the player he's receiving experience like: "**+1000 Network Exper
 ### /alonsolevels addmoney \<player> \<money> \<no-output> \<hide-notification> \<currency=VAULT> (🔰 PREMIUM ONLY)
 **Description:** Adds money directly to player's balance according to multipliers for that player.\
 💠 Option *currency=* can be VAULT/PLAYER_POINTS/TOKEN_MANAGER. Only applies if required plugin is installed.\
-If not selected it will use default value. (By default it's VAULT). **(Option since 2.1-BETA-PRO ✔️)**
+If not selected it will use default value. (By default it's VAULT). **(Option since 2.1-BETA-PRO ✔️)**\
 **Permission:** alonsolevels.admin
 
 ### /alonsolevels addrandommoney \<player> \<min> \<max> \<no-output> \<hide-notification> \<currency=VAULT> (🔰 PREMIUM ONLY)
 **Description:** Adds random money directly to player's balance according to multipliers for that player.\
 💠 Option *currency=* can be VAULT/PLAYER_POINTS/TOKEN_MANAGER. Only applies if required plugin is installed.\
-If not selected it will use default value. (By default it's VAULT). **(Option since 2.1-BETA-PRO ✔️)**
+If not selected it will use default value. (By default it's VAULT). **(Option since 2.1-BETA-PRO ✔️)**\
 **Permission:** alonsolevels.admin
 
 ### /alonsolevels reload
