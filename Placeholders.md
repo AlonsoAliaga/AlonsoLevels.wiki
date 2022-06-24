@@ -12,6 +12,10 @@ Returns player's level.\
 ### %alonsolevels_color% (🔰 PREMIUM ONLY)
 Returns player's color based on his level. Requires colors.yml file configured.\
 **Example:** §a
+### %alonsolevels_last_color% (🔰 PREMIUM ONLY - Added in 2.2.5-BETA-PRO)
+Returns player's color based on his level. Requires colors.yml file configured with multiple colors per rank per level.\
+Otherwise, returns the same color as %alonsolevels_color% placeholder.\
+**Example:** §b
 ### %alonsolevels_colored_level% (🔰 PREMIUM ONLY)
 Returns player's level with color defined in colors.yml file.\
 **Example:** 200
@@ -36,6 +40,20 @@ Returns player's next level with star or returns "&c&lMAX" if already max level 
 ### %alonsolevels_next_colored_level_format% (🔰 PREMIUM ONLY)
 Returns player's next level with star and color defined or returns "&c&lMAX" if already max level (Taken from config).\
 **Example:** 201✫
+
+### %alonsolevels_colorize_YOURCUSTOMTEXT% (🔰 PREMIUM ONLY - Added in 2.2.5-BETA-PRO)
+Returns YOURCUSTOMTEXT parsed with colors from player level. **Supports placeholderapi with {} instead of %%.**\
+If you want to use **PlaceholderAPI** you must use {player_name} instead of %player_name%.\
+You can add spaces using the placeholder {S} or {SPACE} to add one space " ".
+**Example:** §aYOURCUSTOMTEXT
+### %alonsolevels_colorize_ignorespaces_YOURCUSTOMTEXT% (🔰 PREMIUM ONLY - Added in 2.2.5-BETA-PRO)
+Returns YOURCUSTOMTEXT parsed with colors from player level. **Supports placeholderapi with {} instead of %%.**\
+If you want to use **PlaceholderAPI** you must use {player_name} instead of %player_name%.\
+You can add spaces using the placeholder {S} or {SPACE} to add one single space " ".\
+💠 **How is this different from %alonsolevels_colorize_YOURCUSTOMTEXT%?**\
+If color selected has multiple colors, this will add the color for each letter IGNORING spaces.\
+This means messages WON'T skip a color if character is empty space.\
+**Example:** §aYOURCUSTOMTEXT
 ### %alonsolevels_experience%
 Returns player's experience.\
 **Example:** 120000
