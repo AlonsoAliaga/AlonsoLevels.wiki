@@ -37,7 +37,7 @@ want to notify the player he's receiving experience like: "**+1000 Network Exper
 **Description:** Reset player data **(Console only)**\
 **Permission:** alonsolevels.admin
 
-### /alonsolevels addexp \<player> <amount> \<no-output> \<hide-notification>
+### /alonsolevels addexp \<player> \<amount> \<no-output> \<hide-notification>
 **Description:** Add experience to player\
 **Permission:** alonsolevels.admin
 
