@@ -1,7 +1,7 @@
 # Leaderboards
 You can add leaderboards from AlonsoLevels if you install [**AlonsoLeaderboards**](https://www.spigotmc.org/resources/84267/)\
 \
-**To create leaderboard please read guide from AlonsoLeaderboards [HERE](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)**
+**To create leaderboard please read guide from AlonsoLeaderboards [HERE](https://github.com/AlonsoAliaga/AlonsoLeaderboards/wiki/How-to-place-leaderboards)**!
 ## Available identifiers
 ### alevels-level
 Leaderboard for players level. It's ordered in decreasing, higher level to lower level. (Based on experience)\
