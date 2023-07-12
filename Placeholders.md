@@ -93,10 +93,10 @@ Returns experience left to level up.\
 ### %alonsolevels_experience_to_level_up_format%
 Returns experience left to level up with format.\
 **Example:** 60k
-### %alonsolevels_experience_in_current_level%
+### %alonsolevels_required_experience_in_current_level%
 Returns experience in current level.\
 **Example:** 120000
-### %alonsolevels_required_experience_in_current_level%
+### %alonsolevels_required_experience_in_current_level_format%
 Returns experience in current level with format.\
 **Example:** 120k
 ### %alonsolevels_coin_multiplier%
