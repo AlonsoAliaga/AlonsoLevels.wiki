@@ -99,12 +99,12 @@ Returns experience in current level.\
 ### %alonsolevels_required_experience_in_current_level_format%
 Returns experience in current level with format.\
 **Example:** 120k
-### %alonsolevels_total_required_experience_in_current_level% (🔰Added in 2.2.5-BETA-PRO)
+### %alonsolevels_total_required_experience_in_current_level% (🔰 Since 2.2.5-BETA(-PRO))
 Returns total experience in current level. (Not only the experience required in for the next level)\
-**Example:** 120000
-### %alonsolevels_total_required_experience_in_current_level_format% (🔰 Added in 2.2.5-BETA-PRO)
+**Example:** 160000
+### %alonsolevels_total_required_experience_in_current_level_format% (🔰 Since 2.2.5-BETA(-PRO))
 Returns total experience in current level with format. (Not only the experience required in for the next level)\
-**Example:** 120k
+**Example:** 160k
 ### %alonsolevels_coin_multiplier%
 Returns total coin multiplier for player or 1.0 if player is not loaded.\
 **Example:** 2.5 or 1.0
