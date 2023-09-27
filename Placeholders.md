@@ -12,7 +12,7 @@ Returns player's level.\
 ### %alonsolevels_color% (🔰 PREMIUM ONLY)
 Returns player's color based on his level. Requires colors.yml file configured.\
 **Example:** §a
-### %alonsolevels_last_color% (🔰 PREMIUM ONLY - Added in 2.2.5-BETA-PRO)
+### %alonsolevels_last_color% (🔰 PREMIUM ONLY - Added in 2.3-BETA-PRO)
 Returns player's color based on his level. Requires colors.yml file configured with multiple colors per rank per level.\
 Otherwise, returns the same color as %alonsolevels_color% placeholder.\
 **Example:** §b
@@ -41,12 +41,12 @@ Returns player's next level with star or returns "&c&lMAX" if already max level 
 Returns player's next level with star and color defined or returns "&c&lMAX" if already max level (Taken from config).\
 **Example:** 201✫
 
-### %alonsolevels_colorize_YOURCUSTOMTEXT% (🔰 PREMIUM ONLY - Added in 2.2.5-BETA-PRO)
+### %alonsolevels_colorize_YOURCUSTOMTEXT% (🔰 PREMIUM ONLY - Added in 2.3-BETA-PRO)
 Returns YOURCUSTOMTEXT parsed with colors from player level. **Supports placeholderapi with {} instead of %%.**\
 If you want to use **PlaceholderAPI** you must use {player_name} instead of %player_name%.\
 You can add spaces using the placeholder {S} or {SPACE} to add one space " ".
 **Example:** §aYOURCUSTOMTEXT
-### %alonsolevels_colorize_ignorespaces_YOURCUSTOMTEXT% (🔰 PREMIUM ONLY - Added in 2.2.5-BETA-PRO)
+### %alonsolevels_colorize_ignorespaces_YOURCUSTOMTEXT% (🔰 PREMIUM ONLY - Added in 2.3-BETA-PRO)
 Returns YOURCUSTOMTEXT parsed with colors from player level. **Supports placeholderapi with {} instead of %%.**\
 If you want to use **PlaceholderAPI** you must use {player_name} instead of %player_name%.\
 You can add spaces using the placeholder {S} or {SPACE} to add one single space " ".\
