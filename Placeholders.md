@@ -7,9 +7,9 @@ Returns plugin developer.\
 Returns plugin version.\
 **Example:** 0.1-BETA
 ### %alonsolevels_is_max_level% (🔰 Added in 2.3.1-BETA[-PRO])
-Returns if player is max level or not.\
+Returns if player is max level or not.
 ### %alonsolevels_loaded% (🔰 Added in 2.3.1-BETA[-PRO])
-Returns if player is loaded in cache or not.\
+Returns if player is loaded in cache or not.
 ### %alonsolevels_level%
 Returns player's level.\
 **Example:** 200
