@@ -145,3 +145,5 @@ Returns the string defined in config file when player has available normal rewar
 Returns the string defined in config file when player has available veteran rewards to claim. This IGNORES server restrictions.\
 ### %alonsolevels_available_all_rewards_format% (🔰 PREMIUM ONLY)
 Returns the string defined in config file when player has available rewards to claim. This IGNORES server restrictions.\
+### %alonsolevels_recently_added_experience% (🔰 PREMIUM ONLY)
+Returns the last amount of experience added to the player. If not available, returns selected value from config.\
