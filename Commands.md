@@ -22,7 +22,7 @@ want to notify the player he's receiving experience like: "**+1000 Network Exper
 > /alonsolevels addexp \<target> \<**nooutput**=true/false> \<**hidenotification**=true/false>\
 > 🔎 **Target can be:** (This is **NOT SUPPORTED** by command to set exp/level, only playername)\
 > `*` All connected players in the current server with player data loaded.\
-> `world=` All players in specified world(s). Multiple worlds supported using commas.>\
+> `world=` All players in specified world(s). Multiple worlds supported using commas.\
 > `playername` Player with the speficied name if connected with player data loaded.\
 > 📚 **No output option can be:**\
 > `true` No message is sent in console (or player executing the command). Prevent spams.\
